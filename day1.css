@@ -1,0 +1,15 @@
+h1{
+    background-color: aqua;
+    width: 400px;
+    margin: 10px;
+    padding: 30px;
+    border: solid black;
+}
+body{
+    /* background-image: url(sqi.jpg); */
+    background-color: aquamarine;
+}
+footer{
+    background-color: orange;
+    width: 150px;
+}
