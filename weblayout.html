@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Layout</title>
+    <style>
+        * {
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        .container{
+            background-color: burlywood;
+            padding: 30px 60px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .container div {
+            padding: 200px;
+            background-color: aliceblue;
+        }
+
+        .grid{
+            background-color: tomato;
+            padding: 30px 60px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 30px;
+        }
+
+        .grid div{
+            padding: 200px;
+            background-color: turquoise;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Inline -->
+    <h1 style="background-color:red; display: inline;">Hii</h1>
+    <h1 style="background-color:red; display: inline;">Hii</h1>
+    <h1 style="background-color:red; display: inline;">Hii</h1>
+    <h1 style="background-color:red; display: inline;">Hii</h1>
+    <h1 style="background-color:red; display: inline;">Hii</h1>
+    <h1 style="background-color:red; display: inline;">Hii</h1>
+    <!-- Block -->
+    <span style="background-color: blue; display: block;">Hello</span>
+    <span style="background-color: blue; display: block;">Hello</span>
+    <span style="background-color: blue; display: block;">Hello</span>
+    <span style="background-color: blue; display: block;">Hello</span>
+    <span style="background-color: blue; display: block;">Hello</span>
+    <span style="background-color: blue; display: block;">Hello</span>
+    <span style="background-color: blue; display: block;">Hello</span>
+    <!-- Flex -->
+    <div class="container">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+
+    <div class="grid">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+    <!-- Grid -->
+    <!-- Inline Block -->
+</body>
+
+</html>
